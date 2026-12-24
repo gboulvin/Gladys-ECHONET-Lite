@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-24
+
 ### Security
 
 - Update `ws` to 8.23.4 (GHSA-37g9-w4hg-h9qr).
@@ -42,5 +44,6 @@ the notes of the version's GitHub Release.
 - Catalog: `climate`, `energy` and `protocols` categories, search keywords,
   available in Japan.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-ECHONET-Lite/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-ECHONET-Lite/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/gboulvin/Gladys-ECHONET-Lite/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/gboulvin/Gladys-ECHONET-Lite/releases/tag/v1.0.0
